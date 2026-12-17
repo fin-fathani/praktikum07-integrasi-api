@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="490" viewBox="0 0 1440 490" role="img" aria-labelledby="title desc">
+  <title id="title">Diagram Arsitektur Praktikum 07: REST dan GraphQL Satu Service</title>
+  <desc id="desc">Browser mengakses backend Express via HTTPS. Autentikasi memeriksa token. REST dan GraphQL mengakses service buku bersama yang memakai array memori.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#eaf5f6"/><stop offset="1" stop-color="#f7fafb"/></linearGradient>
+    <linearGradient id="hero" x1="0" x2="1"><stop stop-color="#063544"/><stop offset="1" stop-color="#116478"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#114353" flood-opacity=".12"/></filter>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9 Z" fill="#328f8f"/></marker>
+  </defs>
+  <rect width="1440" height="490" rx="22" fill="url(#bg)"/>
+  <rect width="1440" height="96" rx="22" fill="url(#hero)"/>
+  <rect y="76" width="1440" height="20" fill="url(#hero)"/>
+  <text x="46" y="45" fill="white" font-family="Arial,sans-serif" font-size="27" font-weight="bold">Arsitektur Integrasi Web Service</text>
+  <text x="47" y="73" fill="#c8e6e6" font-family="Arial,sans-serif" font-size="15">Praktikum 07 • Satu backend untuk REST dan GraphQL • HTTPS localhost</text>
+  <g stroke="#328f8f" stroke-width="3" fill="none" marker-end="url(#arrow)">
+    <path d="M203 233 H260"/><path d="M442 233 H500"/>
+    <path d="M666 233 H697 V171 H725"/>
+    <path d="M697 233 V299 H725"/>
+    <path d="M919 171 H956 V225 H982"/>
+    <path d="M919 299 H956 V250 H982"/>
+    <path d="M1185 238 H1234"/>
+  </g>
+  <g filter="url(#shadow)" font-family="Arial,sans-serif" text-anchor="middle">
+    <rect x="32" y="185" width="171" height="96" rx="15" fill="#ffffff" stroke="#cce2e4"/>
+    <text x="117" y="225" font-size="20" fill="#183e4b" font-weight="bold">Browser</text>
+    <text x="117" y="247" font-size="13" fill="#64828c">Frontend Consumer</text>
+    <rect x="260" y="185" width="182" height="96" rx="15" fill="#ffffff" stroke="#cce2e4"/>
+    <text x="351" y="221" font-size="19" fill="#183e4b" font-weight="bold">HTTPS</text>
+    <text x="351" y="244" font-size="17" fill="#0b7777">Express 5</text>
+    <text x="351" y="262" font-size="12" fill="#64828c">Port 3543</text>
+    <rect x="500" y="185" width="166" height="96" rx="15" fill="#ffffff" stroke="#cce2e4"/>
+    <text x="583" y="222" font-size="18" fill="#183e4b" font-weight="bold">Autentikasi</text>
+    <text x="583" y="243" font-size="13" fill="#64828c">Bearer + Role</text>
+    <text x="583" y="262" font-size="12" fill="#64828c">401 / 403</text>
+    <rect x="725" y="128" width="194" height="86" rx="15" fill="#def8f0" stroke="#8edbc1"/>
+    <text x="822" y="164" font-size="20" fill="#006e5d" font-weight="bold">REST Router</text>
+    <text x="822" y="187" font-size="13" fill="#397d72">GET / POST / PUT / DELETE</text>
+    <rect x="725" y="256" width="194" height="86" rx="15" fill="#e5efff" stroke="#a9c6f1"/>
+    <text x="822" y="292" font-size="20" fill="#205a9a" font-weight="bold">GraphQL</text>
+    <text x="822" y="315" font-size="13" fill="#5b7c9d">Query + Mutation</text>
+    <rect x="982" y="185" width="203" height="106" rx="15" fill="#0b6071" stroke="#0b6071"/>
+    <text x="1083" y="226" font-size="21" fill="#ffffff" font-weight="bold">books.cjs</text>
+    <text x="1083" y="250" font-size="14" fill="#d2eeee">Service bersama</text>
+    <text x="1083" y="270" font-size="12" fill="#d2eeee">Validasi dan CRUD</text>
+    <rect x="1234" y="185" width="174" height="106" rx="15" fill="#ffffff" stroke="#cce2e4"/>
+    <text x="1321" y="225" font-size="20" fill="#183e4b" font-weight="bold">Data Buku</text>
+    <text x="1321" y="247" font-size="13" fill="#64828c">Array in-memory</text>
+    <text x="1321" y="266" font-size="12" fill="#64828c">2 buku awal</text>
+  </g>
+  <rect x="34" y="383" width="1373" height="66" rx="12" fill="#e3eeee"/>
+  <text x="52" y="408" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#20515c">Prinsip Utama</text>
+  <text x="52" y="429" font-family="Arial,sans-serif" font-size="15" fill="#3d6771">REST dan GraphQL memakai data dan aturan yang sama. Reader hanya membaca; admin dapat mengubah. Token berlaku 15 menit.</text>
+</svg>

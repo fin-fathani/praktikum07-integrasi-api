@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d3443">
+  <title>WSE07 | Katalog Perpustakaan Kampus</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="eyebrow"><span class="marker"></span> PRAKTIKUM 07 · WEB SERVICE ENGINEERING</div>
+      <h1>Katalog Perpustakaan Kampus<span class="accent">.</span></h1>
+      <p class="subtitle">Satu sumber data, dua cara mengakses: REST dan GraphQL.</p>
+      <div class="hero-meta"><span>Node.js · Express 5</span><span>GraphQL.js 16</span><span>HTTPS Lokal</span></div>
+      <div class="hero-glow" aria-hidden="true"></div>
+    </header>
+    <main class="workspace">
+      <section class="panel" aria-labelledby="loginTitle">
+        <div class="panel-head"><span class="step">01</span><div><h2 id="loginTitle">Akses Pengguna</h2><p>Masuk menggunakan akun latihan pembaca atau admin.</p></div></div>
+        <div class="form-grid">
+          <label>Pengguna <select id="username"><option value="pembaca">pembaca · reader</option><option value="admin">admin · pengelola</option></select></label>
+          <label>Password <input id="password" type="password" autocomplete="off" placeholder="Password dari .env"></label>
+        </div>
+        <div class="actions"><button id="login" type="button">Masuk</button><button id="logout" type="button" class="secondary" disabled>Keluar</button><span id="account" class="account-status">Belum login</span></div>
+      </section>
+      <section class="panel" aria-labelledby="catalogTitle">
+        <div class="panel-head"><span class="step">02</span><div><h2 id="catalogTitle">Jelajahi Katalog</h2><p>Gunakan REST atau GraphQL untuk membaca sumber data yang sama.</p></div></div>
+        <div class="form-grid">
+          <label>Mode API <select id="mode"><option value="rest">REST API</option><option value="graphql">GraphQL API</option></select></label>
+          <label>Pencarian Judul <input id="search" maxlength="80" placeholder="Contoh: Kotlin"></label>
+        </div>
+        <div class="actions"><button id="load" type="button" disabled>Muat katalog</button><span id="status" class="result-status" role="status">Login untuk memulai.</span></div>
+        <ul id="books" class="book-list" aria-label="Daftar buku"></ul>
+      </section>
+      <section class="panel admin-panel" id="adminPanel" hidden aria-labelledby="adminTitle">
+        <div class="panel-head"><span class="step">03</span><div><h2 id="adminTitle">Kelola Buku <span class="admin-chip">ADMIN</span></h2><p>Tambahkan buku dan buktikan perubahan dapat dibaca oleh kedua API.</p></div></div>
+        <div class="form-grid">
+          <label>Judul Buku <input id="judul" maxlength="120" placeholder="Contoh: Arsitektur Microservices"></label>
+          <label class="check-field"><span>Detail Ketersediaan</span><span class="check-label"><input type="checkbox" id="tersedia" checked> Tersedia untuk dipinjam</span></label>
+        </div>
+        <div class="actions"><button id="add" type="button">+ Tambah buku</button><span id="actionStatus" class="result-status" role="status">Hanya admin dapat menambah buku.</span></div>
+      </section>
+    </main>
+    <footer><span>WSE · TI24A · Muhammad Alfin Fathani</span><span>REST ⇄ Shared Service ⇄ GraphQL</span></footer>
+  </div>
+</body>
+</html>

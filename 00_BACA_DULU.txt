@@ -1,0 +1,23 @@
+PRAKTIKUM 07 - WEB SERVICE ENGINEERING
+===================================
+
+Folder ini berisi proyek selesai (kode + frontend + REST + GraphQL +
+dokumentasi + pengujian). Tugas Anda hanya menjalankan dan mengambil
+12 screenshot utama. Laporan akademik disusun setelah screenshot tersedia.
+
+PADA WINDOWS:
+1. Ekstrak ZIP ke folder (JANGAN dijalankan langsung dari dalam ZIP).
+2. Dobel klik 01_PERSIAPAN_SEKALI.bat. Memerlukan Node.js 24 dan internet
+   saat pemasangan npm. Password dan sertifikat akan dibuat otomatis.
+3. Dobel klik 02_LIHAT_AKUN_LATIHAN.bat untuk melihat password lokal.
+   Jangan screenshot password / file .env.
+4. Dobel klik 03_JALANKAN_SERVER.bat (BIARKAN JENDELA TETAP TERBUKA).
+5. Dobel klik 04_BUKA_BROWSER.bat; login dan ambil screenshot.
+6. Dobel klik 05_UJI_OTOMATIS.bat untuk hasil PASS/FAIL.
+
+Baca: PANDUAN_SCREENSHOT_12_GAMBAR.md
+Lihat: README.md
+
+Alamat aplikasi: https://localhost:3543
+Peringatan browser: sertifikat self-signed untuk pembelajaran. Ikuti
+aturan trust sertifikat lab, jangan nonaktifkan pemeriksaan TLS global.
